@@ -1,0 +1,10 @@
+MK VIP media assets
+
+Branding has been updated to the supplied MK MODS logo.
+- assets/logo.png: animated-ring centre logo
+- res/drawable-nodpi/logo.png: in-app logo resource
+- res/drawable-nodpi/mk_vip_app_icon.png: launcher/application icon
+- res/drawable-nodpi/ic_stat_mk_vip.png: monochrome notification status icon
+- mipmap-* icon files: launcher icon density variants
+
+background.mp4 remains the existing background video. Replace it separately only if a new video background is supplied.

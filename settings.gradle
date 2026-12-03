@@ -1,0 +1,14 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'MK-VIP'
+
+include ':app'
+include ':tcpdump'
+include ':webserver'
+include ':sentrystub'
