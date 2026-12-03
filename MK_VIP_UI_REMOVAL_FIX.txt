@@ -1,0 +1,13 @@
+MK VIP UI routing and notification branding fix
+
+Changes in this revision:
+- Legacy AdAway HomeActivity is now a compatibility redirect to PremiumHomeActivity and no longer renders the old dashboard.
+- VPN status notification content tap opens PremiumHomeActivity.
+- VPN configuration notification intent opens PremiumHomeActivity.
+- Update notification content tap opens PremiumHomeActivity.
+- VPN session label changed from AdAway to MK VIP Shield.
+- VPN notification title changed from 'Ad-blocker VPN ...' to 'MK VIP VPN ...'.
+- VPN notification channel is branded as MK VIP Shield for fresh installs.
+- Existing VPN service and tunnel implementation are retained.
+
+Build status: Not compiled. Gradle 9.8.2 could not be downloaded because network DNS access to services.gradle.org is unavailable in this environment.

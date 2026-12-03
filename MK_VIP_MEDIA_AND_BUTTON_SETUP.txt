@@ -1,0 +1,30 @@
+MK VIP – FREE FIRE GAME SELECTION
+
+The existing AdAway-based VPN implementation and Gradle project configuration are retained.
+
+Main flow:
+1. Tap ACTIVATE SHIELD.
+2. Grant Android VPN consent when requested.
+3. MK VIP starts the existing VPN service and waits for both its stored service state
+   and an active Android VPN network transport.
+4. After the VPN is confirmed active, the native SELECT YOUR GAME dialog appears.
+5. Only these exact package/label pairs can be listed:
+   - Free Fire: com.dts.freefireth
+   - Free Fire MAX: com.dts.freefiremax
+   - Free Fire India: com.garena.game.ffi
+6. The selected package is checked again and launched using its Android launcher intent.
+7. TERMINATE LAUNCHER TUNNEL uses the existing VpnServiceControls.stop() mechanism.
+
+Assets:
+- Optional looping video: app/src/main/assets/background.mp4
+- Optional center logo: app/src/main/assets/logo.png
+
+The source includes fallback artwork if either optional asset is absent.
+The uploaded source ZIP did not contain background.mp4 or logo.png; add your own files
+at the paths above if you want those custom assets included.
+
+Build:
+- Open the project root in Android Studio.
+- Allow Gradle to sync, then build the app module.
+- This environment could not download the Gradle wrapper distribution, so a local
+  compilation result has not been verified.

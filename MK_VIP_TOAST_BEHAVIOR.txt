@@ -1,0 +1,16 @@
+MK VIP – BOTTOM TOAST BEHAVIOR
+
+This revision preserves the existing MK VIP launcher icon and the existing VPN foreground-service notification branding.
+
+Toast behavior:
+- No activation Toast is shown just because the VPN service reports RUNNING.
+- After a supported game is selected and Android moves the game to the foreground, the app shows the standard short Android Toast: "BYPASS ACTIVATED".
+- When the user presses the in-app stop button and the VPN service reports STOPPED, the app shows: "BYPASS DEACTIVATED".
+
+The Toast uses Toast.makeText(). On Android 12 and newer, Android displays the app launcher icon alongside a standard text Toast. The launcher icon is configured in app/src/main/AndroidManifest.xml as @drawable/mk_vip_app_icon.
+
+Important:
+- This is a standard Android bottom Toast, not a heads-up notification, dialog, or persistent status-bar notification.
+- Android controls the exact Toast appearance and duration. Apps cannot force Android to display an arbitrary custom Toast layout on all Android versions.
+- The VPN foreground-service notification remains separate and is required while the VPN is active.
+- Build status has not been verified in this environment; open the project in Android Studio/AIDE-compatible Gradle setup and build the app module.
